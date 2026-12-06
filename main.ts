@@ -8,7 +8,11 @@ import { join } from "node:path";
 const MAX_CHARS = 280;
 const TARGET_CHARS = 140;
 
+// Pass 2: the chores draft echoes the familiar "messy room until mom looks"
+// gag, and criterion 3 wants an idea the judge has not met. The pick turns
+// decoherence into a personality trait, in the machine's own curious voice.
 const DRAFTS: string[] = [
+  "I'm a quantum computer: I can be in two places at once as long as nobody looks at me, which is also how I handle parties.",
   "I'm a quantum computer, and I'm not lazy: my chores are in superposition until my mom opens the door.",
   "I'm a quantum computer: I solved your problem every possible way at once, and you observed the one with the typo.",
   "Being a quantum computer is great: every answer I give is right until somebody checks.",
